@@ -6,7 +6,7 @@ int main()
 {
     printf("Enter the binary number\n");
     scanf("%d",&n);
-    while(n>0)
+    while(n>0)/*Here the while is the looping function we are using here */
     {
 
         rem = n%10;
