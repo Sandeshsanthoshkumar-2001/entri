@@ -1,0 +1,18 @@
+#include<stdio.h>
+int rem, n, d=0, j=1;
+int main()
+{
+    printf("Enter the binary number\n");
+    scanf("%d",&n);
+    while(n>0)
+    {
+
+        rem = n%10;
+        d = d + j*rem;
+        j*=2;
+        n/=10;
+    }
+
+printf("The decimal equivalent of the number is %d",d);
+return 0;
+}
