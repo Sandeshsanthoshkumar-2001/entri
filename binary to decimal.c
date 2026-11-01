@@ -9,7 +9,7 @@ int main()
     while(n>0)
     {
 
-        rem = n%10;
+        rem = n%10;/* help to find the reminder*/
         d = d + j*rem;
         j*=2;
         n/=10;
