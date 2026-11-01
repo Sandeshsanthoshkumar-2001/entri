@@ -1,4 +1,6 @@
 #include<stdio.h>
+/*binart to decimal program begins
+*/
 int rem, n, d=0, j=1;
 int main()
 {
