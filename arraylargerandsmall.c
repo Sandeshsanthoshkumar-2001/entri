@@ -1,4 +1,5 @@
 #include<stdio.h>
+/* This a programme of array of larger and smaller*/
 int main()
 {
     int i,j,arr[5],temp[1], small[1];
